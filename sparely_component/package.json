@@ -66,7 +66,7 @@
     "rollup-plugin-postcss": "^4.0.2",
     "rollup-plugin-sass": "^1.12.21",
     "size-limit": "^9.0.0",
-    "tsdx": "^0.14.1",
+    "tsdx": "^2.0.0",
     "tslib": "^2.6.2",
     "typescript": "^5.2.2"
   }
